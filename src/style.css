@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#f5f7fa;background:#111827;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html,body,#app,#game{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:#111827}
+#game{position:absolute;inset:0}
+#game canvas{display:block;width:100%;height:100%}
+#hud{position:absolute;inset:0;pointer-events:none}
+.hud-top{position:absolute;top:22px;left:26px;right:26px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-size:12px;font-weight:800;letter-spacing:2px;text-shadow:0 2px 10px #0008}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid #ffffff70;border-radius:9px;background:#111827a8;font-family:'Barlow Condensed';font-size:17px;letter-spacing:0}
+.weather-pill,.location-card,.objective-card{background:#101923c9;border:1px solid #ffffff24;backdrop-filter:blur(8px);border-radius:9px}
+.weather-pill{display:flex;align-items:center;gap:9px;padding:10px 14px;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.weather-dot{width:7px;height:7px;border-radius:50%;background:#8acb91;box-shadow:0 0 12px #8acb91}
+.hud-bottom{position:absolute;bottom:24px;left:26px;display:flex;gap:10px}
+.location-card,.objective-card{padding:11px 15px;min-width:140px;display:flex;flex-direction:column;gap:4px}
+.objective-card{min-width:230px}
+.eyebrow{font-size:9px;letter-spacing:1.5px;color:#aab7c5;font-weight:700}
+.location-card strong,.objective-card strong{font-size:12px;letter-spacing:.3px}
+#crosshair{position:absolute;left:50%;top:50%;width:5px;height:5px;border:1px solid #fff;border-radius:50%;transform:translate(-50%,-50%);opacity:.75}
+.interaction{position:absolute;left:50%;bottom:22%;transform:translateX(-50%);padding:10px 15px;border-radius:8px;background:#101923dc;border:1px solid #ffffff40;font-size:12px;font-weight:600;white-space:nowrap}
+.hidden{display:none!important}
+.screen{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(90deg,#08111bd9,#08111b75 55%,#08111b45)}
+.welcome-card{width:min(520px,calc(100% - 40px));padding:42px;border:1px solid #ffffff2b;border-radius:16px;background:#101923e8;box-shadow:0 25px 90px #0007;backdrop-filter:blur(14px)}
+.kicker{font-size:10px;font-weight:700;letter-spacing:2px;color:#a9bdc9}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(64px,10vw,100px);line-height:.78;letter-spacing:1px;margin:24px 0 18px;font-weight:900}
+h1 span{color:#e6b85c}
+.welcome-card p,.briefing-card p{color:#c2ccd5;font-size:14px;line-height:1.7;max-width:390px}
+.feature-row{display:flex;flex-wrap:wrap;gap:7px;margin:23px 0}
+.feature-row span{font-size:8px;font-weight:700;letter-spacing:1px;color:#d5dde4;border:1px solid #ffffff25;border-radius:5px;padding:7px 8px}
+button{border:0;border-radius:7px;background:#e6b85c;color:#17202a;padding:14px 18px;font:800 11px 'DM Sans';letter-spacing:1.1px;cursor:pointer;transition:filter .15s,transform .15s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+button span{padding-left:22px;font-size:17px}
+.welcome-card small{display:block;margin-top:14px;color:#8d9aa8;font-size:10px;line-height:1.5}
+.briefing{position:absolute;inset:0;display:grid;place-items:center;background:#08111b77;pointer-events:auto}
+.briefing-card{width:min(400px,calc(100% - 32px));padding:28px;border:1px solid #ffffff35;border-radius:12px;background:#111d2a}
+.briefing-card h2{font-family:'Barlow Condensed';font-size:36px;margin:10px 0}
+.briefing-card button{margin-top:12px}
+.toast{position:absolute;left:50%;top:82px;transform:translateX(-50%);padding:10px 15px;background:#101923e8;border:1px solid #ffffff35;border-radius:8px;font-size:11px}
+.loading{position:absolute;inset:0;display:grid;place-items:center;background:#111827;color:#e6b85c;font:700 12px 'DM Sans';letter-spacing:3px;z-index:5}
+.loading span{animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.2}}
+@media(max-width:600px){.hud-top{top:12px;left:12px;right:12px}.hud-bottom{left:12px;bottom:12px;gap:6px}.location-card,.objective-card{padding:9px 10px;min-width:0}.objective-card{max-width:190px}.welcome-card{padding:28px}.weather-pill{padding:8px 10px;font-size:8px}}
