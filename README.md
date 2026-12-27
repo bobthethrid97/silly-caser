@@ -1,8 +1,24 @@
 # Silly Chaser
 
-A lightweight first-person 3D tornado-chasing prototype designed for Chromebook-friendly performance.
+A lightweight first-person 3D tornado-chasing prototype designed to run on school Chromebooks and other modest hardware.
 
-The repository starts as a browser-based Three.js game. The first playable draft will include a shared-style garage starting area, a small country town, basic first-person movement, a drivable chase vehicle, and a simple tornado/weather sequence.
+## Current rough draft
+
+- First-person camera and mouse look
+- A garage starting area with a chase truck
+- A small country town with houses, a shop, a barn, roads, and open space
+- A simple weather transition and distant animated tornado
+- Low-poly geometry, limited rain particles, no real-time shadows, and capped render resolution for performance
+
+## Controls
+
+- **WASD / arrow keys:** Move or drive
+- **Mouse:** Look around
+- **E:** Enter or leave the chase truck when nearby
+- **Shift:** Walk faster
+- **Esc:** Release the mouse pointer
+
+Start the game, wait for the weather radio briefing, then get into the truck and head toward the storm.
 
 ## Run locally
 
@@ -11,4 +27,6 @@ npm install
 npm run dev
 ```
 
-Multiplayer and Google sign-in are not included in this first visual/gameplay prototype; they need a configured shared backend and server-side account roles before they can be safely enabled.
+## Not in this prototype yet
+
+This is the first playable visual/gameplay draft, not the finished multiplayer game. Shared multiplayer sessions, Google sign-in, persistent player profiles, and owner/dev/mod permissions need a configured backend. Those should be added with server-side authorization rather than browser-only role checks. The existing Pocket Monster Bazaar backend should not be assumed to be connected to this repository until its project configuration and access are deliberately set up.
