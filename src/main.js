@@ -184,7 +184,7 @@ function startStorm(){
 }
 
 function update(dt){
-  elapsed+=dt;
+  if(started) elapsed+=dt;
   if(started&&!stormStarted&&elapsed>28)startStorm();
   if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)toast.classList.add('hidden');}
   const forward=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0);
