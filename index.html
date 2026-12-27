@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="Silly Chaser — a first-person 3D storm-chasing game prototype." />
+    <title>Silly Chaser</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game"></div>
+      <div id="hud">
+        <div class="hud-top">
+          <div class="brand"><span class="brand-mark">SC</span><span>SILLY CHASER</span></div>
+          <div class="weather-pill"><span class="weather-dot"></span><span id="weather-label">CLEAR SKIES</span></div>
+        </div>
+        <div class="hud-bottom">
+          <div class="location-card"><span class="eyebrow">CURRENT LOCATION</span><strong id="location-label">GARAGE</strong></div>
+          <div class="objective-card"><span class="eyebrow">OBJECTIVE</span><strong id="objective-label">Wait for the storm briefing</strong></div>
+        </div>
+        <div id="crosshair"></div>
+        <div id="interaction" class="interaction hidden"></div>
+      </div>
+      <section id="welcome" class="screen">
+        <div class="welcome-card">
+          <div class="kicker">COUNTRY ROAD • STORM SEASON</div>
+          <h1>SILLY<br /><span>CHASER</span></h1>
+          <p>Start in the garage. Watch the weather turn. When the storm forms, get out there and follow it.</p>
+          <div class="feature-row"><span>FIRST-PERSON 3D</span><span>LIGHTWEIGHT WORLD</span><span>PROTOTYPE 0.1</span></div>
+          <button id="start-button">ENTER THE GARAGE <span>→</span></button>
+          <small>Click to begin. Mouse looks around · WASD moves · E interacts · Esc releases the mouse.</small>
+        </div>
+      </section>
+      <section id="briefing" class="briefing hidden">
+        <div class="briefing-card">
+          <span class="eyebrow">WEATHER RADIO</span>
+          <h2>Storm watch issued</h2>
+          <p>A strong storm is building west of town. Get to the truck and head out when the funnel becomes visible.</p>
+          <button id="acknowledge-button">COPY THAT</button>
+        </div>
+      </section>
+      <div id="toast" class="toast hidden"></div>
+      <div id="loading" class="loading">BUILDING THE TOWN<span>...</span></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
